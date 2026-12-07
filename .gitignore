@@ -1,0 +1,8 @@
+node_modules/
+*.mp4
+*.mp3
+palavras.json
+teste_folha.jpg
+conferencia/
+refs/
+__pycache__/

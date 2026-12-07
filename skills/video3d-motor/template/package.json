@@ -1,0 +1,14 @@
+{
+  "name": "video3d-projeto",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "preview": "node render.mjs --preview",
+    "render": "node render.mjs",
+    "teste": "node render.mjs --teste"
+  },
+  "dependencies": {
+    "playwright-core": "^1.49.0",
+    "three": "^0.170.0"
+  }
+}
